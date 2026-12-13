@@ -1,0 +1,11 @@
+class Solution {
+    public String replaceDigits(String s) {
+        char[] ch = s.toCharArray();
+        for(int i = 0; i < s.length(); i++){
+            if(Character.isDigit(ch[i])){
+                ch[i] = (char)(ch[i - 1] + (ch[i] - '0'));
+            }
+        }
+        return new String(ch);
+    }
+}
