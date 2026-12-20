@@ -1,9 +1,8 @@
 class Solution {
     public boolean validPalindrome(String s) {
-        char[] arr = s.toCharArray();
-        int left =0, right = arr.length -1;
+        int left =0, right = s.length() -1;
         while(left <= right){
-            if(arr[left] == arr[right]){
+            if(s.charAt(left) == s.charAt(right)){
                 left++;
                 right--;
             }else{
@@ -13,9 +12,8 @@ class Solution {
         return true;
     }
     public boolean isPalindrome(String s, int left, int right){
-        char[] arr = s.toCharArray();
         while(left<right){
-            if(arr[left] == arr[right]){
+            if(s.charAt(left) == s.charAt(right)){
                 left++;
                 right--;
             }else{
