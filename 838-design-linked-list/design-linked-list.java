@@ -12,7 +12,8 @@ class MyLinkedList {
 
 
     public MyLinkedList() {
-        
+        head = null;
+        size = 0;
     }
     
     public int get(int index) {
